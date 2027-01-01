@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Pony Hunter X</title>
+    <meta name="description" content="Shoot ponies and passers-by before time runs out. A free, open source hunting game that runs in your browser.">
+    <!-- What a link to the game shows when it is shared. The address comes from .env: these must be whole addresses.
+         Raise the number after ?v= along with a new picture, or sites that kept the old one go on showing it. -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Pony Hunter X">
+    <meta property="og:title" content="Pony Hunter X">
+    <meta property="og:description" content="Shoot ponies and passers-by before time runs out. A free, open source hunting game that runs in your browser.">
+    <meta property="og:url" content="%VITE_SITE_URL%">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:image" content="%VITE_SITE_URL%thumbnail.jpg?v=4">
+    <meta property="og:image:type" content="image/jpeg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="The title in gold western letters over a sunny field with colourful ponies and unicorns, a dinosaur, a hedgehog, a badger and a helicopter. One pony is in the crosshair.">
+    <meta name="twitter:card" content="summary_large_image">
+    <!-- Opened from the home screen of a phone, it has no browser bars: the only full screen that iPhones give a page. -->
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <link rel="icon" type="image/png" href="./icon.png">
+    <link rel="apple-touch-icon" href="./icon.png">
+    <style>
+        html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+        #game { width: 100vw; height: 100vh; height: 100dvh; touch-action: none; user-select: none; -webkit-user-select: none; }
+        #message { position: fixed; inset: 0; display: grid; place-items: center; color: #ddd; font: 18px system-ui, sans-serif; pointer-events: none; }
+        #message:empty { display: none; }
+        #message p { margin: 1em; text-align: center; line-height: 2; }
+        #message a { color: #ffd34d; pointer-events: auto; }
+    </style>
+</head>
+<body>
+    <div id="game"></div>
+    <div id="message"></div>
+    <script type="module" src="./src/main.ts"></script>
+</body>
+</html>

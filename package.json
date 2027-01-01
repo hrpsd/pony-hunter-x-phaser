@@ -1,0 +1,22 @@
+{
+  "name": "pony-hunter-x",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Pony Hunter X in the browser, on Phaser 4",
+  "license": "AGPL-3.0-or-later",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/roboto": "6.0.1",
+    "phaser": "4.3.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

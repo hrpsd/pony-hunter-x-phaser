@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.zip
+# Follows the shaders of Unreal Engine, which its license does not let anyone publish.
+tools/tonecurve.py
